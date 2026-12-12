@@ -1,0 +1,229 @@
+
+/* FUENTES */
+
+@font-face {
+    font-family: "Starborn";
+    src: url("../fuentes/Starborn.otf");
+}
+
+@font-face {
+    font-family: "Lato";
+    src: url("../fuentes/Lato-Regular.ttf");
+}
+
+@font-face {
+    font-family: "Lato";
+    src: url("../fuentes/Lato-Bold.ttf");
+}
+
+
+/* ESTILOS GENERALES */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Lato", sans-serif;
+    background-color: #101014;
+}
+
+
+/* PORTADA */
+
+.portada {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px;
+    background-color: #17171d;
+    background-image:
+        radial-gradient(circle at center, #35303b 0%, #17171d 65%);
+}
+
+
+/* MARCO DECORATIVO */
+
+.portada::before {
+    content: "";
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    border: 1px solid #713c50;
+    pointer-events: none;
+}
+
+
+/* CONTENIDO CENTRAL */
+
+.contenido {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    max-width: 650px;
+}
+
+.contenido h1 {
+    font-family: "Starborn", sans-serif;
+    font-size: 48px;
+    color: #f3e8ed;
+    margin-bottom: 25px;
+    text-shadow: 3px 3px 0px #8c354f;
+}
+
+.contenido p {
+    font-family: "Lato", sans-serif;
+    font-weight: normal;
+    font-size: 19px;
+    color: #d2c5cc;
+    margin-bottom: 35px;
+}
+
+.boton {
+    font-family: "Lato", sans-serif;
+    font-weight: bold;
+}
+
+
+/* BOTÓN */
+
+.boton {
+    display: inline-block;
+    padding: 14px 38px;
+    background-color: #a63d5b;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border: 2px solid #e18aa2;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #d05273;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px #a63d5b66;
+}
+
+
+/* CAPAS PARA LAS IMÁGENES */
+
+
+/* COLLAGE DE PERSONAJES */
+
+.personajes img {
+    position: absolute;
+    object-fit: contain;
+    height: auto;
+    filter: drop-shadow(0 5px 8px #00000090);
+}
+
+/* KILLERS */
+
+.x2011 {
+    width: 135px;
+    left: 2%;
+    top: 4%;
+}
+
+.fleetway {
+    width: 145px;
+    left: 22%;
+    top: 2%;
+}
+
+.kolossos {
+    width: 145px;
+    right: 3%;
+    top: 3%;
+}
+
+/* SURVIVORS SUPERIORES */
+
+.cream {
+    width: 115px;
+    left: 42%;
+    top: 3%;
+}
+
+.eggman {
+    width: 125px;
+    right: 25%;
+    top: 4%;
+}
+
+.sonic {
+    width: 125px;
+    left: 3%;
+    top: 37%;
+}
+
+.blaze {
+    width: 135px;
+    right: 3%;
+    top: 37%;
+}
+
+/* ZONA CENTRAL E INFERIOR */
+
+.knuckles {
+    width: 125px;
+    left: 19%;
+    top: 49%;
+}
+
+.tails {
+    width: 120px;
+    left: 35%;
+    bottom: 2%;
+}
+
+.silver {
+    width: 145px;
+    right: 35%;
+    bottom: 2%;
+}
+
+.metal {
+    width: 145px;
+    right: 17%;
+    top: 47%;
+}
+
+/* PERSONAJES PROTAGONISTAS */
+
+.amy {
+    width: 235px;
+    left: 1%;
+    bottom: 0%;
+    z-index: 3;
+}
+
+.tripwire {
+    width: 255px;
+    right: 1%;
+    bottom: 0%;
+    z-index: 3;
+}
+
+.decoraciones {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.personajes {
+    z-index: 1;
+}
+
+.decoraciones {
+    z-index: 1;
+}

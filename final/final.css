@@ -1,0 +1,442 @@
+
+/* ==================================
+   FUENTES
+================================== */
+
+@font-face {
+    font-family: "Starborn";
+    src: url("../fuentes/Starborn.otf");
+}
+
+@font-face {
+    font-family: "Lato";
+    src: url("../fuentes/Lato-Regular.ttf");
+}
+
+@font-face {
+    font-family: "Lato";
+    src: url("../fuentes/Lato-Bold.ttf");
+    font-weight: bold;
+}
+
+/* ==================================
+   ESTILOS GENERALES
+================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Lato";
+    background-color: #10151b;
+}
+
+/* ==================================
+   FONDO NAVIDEÑO
+================================== */
+
+.contenedor-final {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    padding: 180px 30px 60px;
+
+    background-image:
+        linear-gradient(rgba(10, 15, 20, 0.55), rgba(10, 15, 20, 0.75)),
+        url("../imagenes/navidad\ \(0\).jfif");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* ==================================
+   GUIRNALDAS
+================================== */
+
+.guirnaldas {
+    position: absolute;
+    top: 0;
+    width: 40%;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.guirnaldas img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.guirnalda1 {
+    left: 0;
+}
+
+.guirnalda2 {
+    left: 40%;
+}
+
+.guirnalda3 {
+    left: 60%;
+}
+
+
+/* ==================================
+   ADORNOS NAVIDEÑOS
+================================== */
+
+.corona {
+    position: absolute;
+    top: 220px;
+    right: 1%;
+    width: 150px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+
+.estrella {
+    position: absolute;
+    top: 195px;
+    left: -0%;
+    width: 200px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+
+.regalo {
+    position: absolute;
+    width: 120px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.regalo img,
+.corona img,
+.estrella img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.regalo1 {
+    top: 860px;
+    left: 3%;
+    width: 150px;
+}
+
+.regalo2 {
+    top: 850px;
+    right: 3%;
+    width: 160px;
+}
+
+/* ==================================
+   ENCABEZADO
+================================== */
+
+.encabezado-final {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    margin-bottom: 55px;
+    color: white;
+}
+
+.encabezado-final h1 {
+    font-family: "Starborn", sans-serif;
+    font-size: 42px;
+    color: #fff1b8;
+    text-shadow: 3px 3px 0 #762b36;
+    margin-bottom: 15px;
+}
+
+.encabezado-final p {
+    font-size: 18px;
+    color: #ffffff;
+}
+
+
+/* ==================================
+   FOTOGRAFÍA PRINCIPAL
+================================== */
+
+.seccion-foto {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 90px;
+}
+
+.marco-videojuego {
+    width: 90%;
+    max-width: 1050px;
+    margin: 0 auto;
+    background-color: #182b27;
+    border: 5px solid #d6ae65;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow:
+        0 0 0 4px #472b28,
+        0 0 0 8px #17231f,
+        0 15px 35px rgba(0, 0, 0, 0.65);
+}
+
+/* BARRA SUPERIOR */
+
+.marco-superior {
+    background-color: #762b36;
+    color: #fff1b8;
+    text-align: center;
+    padding: 13px;
+    border-bottom: 5px solid #b78b43;
+    font-family: "Starborn", sans-serif;
+    font-size: 16px;
+}
+
+/* IMAGEN */
+
+.foto-banner {
+    width: 100%;
+    padding: 10px;
+    background-color: #182b27;
+}
+
+.foto-banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 9px;
+}
+
+/* BARRA INFERIOR */
+
+.marco-inferior {
+    background-color: #183d32;
+    color: #f6e7b4;
+    text-align: center;
+    padding: 12px;
+    border-top: 5px solid #b78b43;
+    font-family: "Starborn", sans-serif;
+    font-size: 13px;
+}
+
+
+
+/* BARRA INFERIOR */
+
+.marco-inferior {
+    background-color: #183d32;
+    color: #f6e7b4;
+    text-align: center;
+    padding: 12px;
+    border-top: 5px solid #b78b43;
+    font-family: "Starborn", sans-serif;
+    font-size: 13px;
+}
+
+/* ==================================
+   MENSAJE FINAL
+================================== */
+
+.mensaje-final {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    color: white;
+    max-width: 750px;
+    margin: 0 auto 70px;
+    padding: 30px;
+    background-color: rgba(12, 25, 22, 0.85);
+    border: 3px solid #b78b43;
+    min-height: 150px;
+}
+
+.mensaje-final h2 {
+    font-family: "Starborn", sans-serif;
+    font-size: 25px;
+    color: #fff1b8;
+    margin-bottom: 20px;
+}
+
+.mensaje-final p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* ==================================
+   NAVEGACIÓN
+================================== */
+
+.navegacion {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.boton {
+    text-decoration: none;
+    color: white;
+    background-color: #762b36;
+    border: 3px solid #b78b43;
+    padding: 12px 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #a74750;
+    transform: translateY(-4px);
+}
+
+/* ==================================
+   NIEVE
+================================== */
+
+#nieve {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    pointer-events: none;
+}
+
+/* COPOS DE NIEVE */
+
+.copo {
+    position: absolute;
+    top: -20px;
+    color: white;
+    font-size: 12px;
+    pointer-events: none;
+    animation: caer linear forwards;
+    text-shadow: 0 0 5px white;
+}
+
+@keyframes caer {
+    0% {
+        transform: translateY(0);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    90% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(var(--recorrido));
+        opacity: 0;
+    }
+}
+
+/* ==================================
+   APARICIÓN DE LA IMAGEN
+================================== */
+
+.foto-banner {
+    animation: aparecerFoto 1.5s ease-out forwards;
+    opacity: 0;
+}
+
+@keyframes aparecerFoto {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==================================
+   ADAPTACIÓN A CELULARES
+================================== */
+
+@media (max-width: 700px) {
+
+    .contenedor-final {
+        padding: 140px 15px 40px;
+        background-attachment: scroll;
+    }
+
+    .encabezado-final h1 {
+        font-size: 27px;
+    }
+
+    .encabezado-final p {
+        font-size: 15px;
+    }
+
+    .marco-videojuego {
+        width: 95%;
+        border-width: 5px;
+    }
+
+    .marco-superior {
+        font-size: 11px;
+    }
+
+    .marco-inferior {
+        font-size: 9px;
+    }
+
+    /* ADORNOS NAVIDEÑOS EN CELULAR */
+
+.corona {
+    width: 75px;
+    top: 180px;
+    right: 0;
+}
+
+.estrella {
+    width: 100px;
+    top: 165px;
+    left: -5px;
+}
+
+.regalo {
+    width: 65px;
+}
+
+.regalo1 {
+    top: auto;
+    bottom: 170px;
+    left: 3%;
+}
+
+.regalo2 {
+    top: auto;
+    bottom: 170px;
+    right: 3%;
+    width: 90px;
+}
+
+
+    .mensaje-final {
+        padding: 20px;
+    }
+
+    .mensaje-final h2 {
+        font-size: 18px;
+    }
+
+    .mensaje-final p {
+        font-size: 15px;
+    }
+}
